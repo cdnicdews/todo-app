@@ -11,11 +11,12 @@
 
 ## Как запустить локально
 
-1. Клонировать репозиторий: `git clone https://github.com/ТВОЙ_ЛОГИН/todo-practice.git`
+1. Клонировать репозиторий: `git clone https://github.com/cdnicdews/todo-app.git`
 2. Установить зависимости: `npm install`
 3. Создать проект в [Firebase Console](https://console.firebase.google.com) и скопировать конфиг в `src/firebase.ts`
 4. Запустить: `npm start`
 
 ## Деплой
 
-[Ссылка на деплой будет здесь]
+https://todo-app-ruby-beta-z4b1uv825r.vercel.app
+## 4
