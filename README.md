@@ -1,11 +1,21 @@
+# Todoist Clone (React + TypeScript + Firebase)
 
-Веб-приложение для управления задачами с возможностью создания, редактирования и удаления задач. Реализована авторизация пользователей и хранение данных в Firebase.
+Клон популярного ToDo-приложения Todoist. Позволяет создавать, отмечать выполненными и удалять задачи. Реализована система авторизации (регистрация/вход) через Firebase Authentication. Данные хранятся в Firestore Database.
 
-- **Frontend**: TypeScript, HTML, CSS
-- **Backend**: Firebase (Firestore, Authentication)
-- **База данных**: Firestore
+## Стек
 
+- React 18
+- TypeScript
+- Firebase (Authentication + Firestore)
+- React Icons
 
-1. Клонируйте репозиторий:
-```bash
-git clone [ссылка на репозиторий]
+## Как запустить локально
+
+1. Клонировать репозиторий: `git clone https://github.com/ТВОЙ_ЛОГИН/todo-practice.git`
+2. Установить зависимости: `npm install`
+3. Создать проект в [Firebase Console](https://console.firebase.google.com) и скопировать конфиг в `src/firebase.ts`
+4. Запустить: `npm start`
+
+## Деплой
+
+[Ссылка на деплой будет здесь]
